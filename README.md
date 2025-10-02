@@ -1,1 +1,1 @@
-# Jumping-on-the-Clouds-algo
+# Jumping-on-the-Clouds-algo The function iterates through the cloud array, always trying to make a jump of 2 if the next-but-one cloud is safe, otherwise jumping 1. It increments the jump count each time and returns the total when reaching the last cloud.
